@@ -1,76 +1,83 @@
-<h1 align="center">Hi 👋, I'm İkbal Avşar Turgut</h1>
-<h3 align="center">Full Stack Developer | ASP.NET Core | Vue.js | Next.js | AI-Powered Systems</h3>
+<h1 align="center">İkbal Avşar Turgut</h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/ikbalavsar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gulsumikbalavsar@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/ikbalavsar">
-    <img src="https://komarev.com/ghpvc/?username=ikbalavsar&label=Profile%20views&color=0e75b6&style=flat" alt="ikbalavsar" />
-  </a>
+  <strong>Full Stack Software Developer</strong><br />
+  TypeScript · ASP.NET Core · Analytics APIs · Web Applications
 </p>
 
----
+<p align="center">
+  <a href="https://ikbalturgut.fyi">Personal Blog</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/ikbalavsar">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:gulsumikbalavsar@gmail.com">Email</a>
+</p>
 
-### 💡 About Me
-🎓 I’m a **Computer Engineer** with hands-on experience in **ASP.NET Core, Vue.js, and Next.js**, passionate about building scalable backend systems and intelligent, AI-driven web applications.  
-🚀 My goal is to develop software that balances **high performance**, **clean architecture**, and **user-focused design**.  
+## About
 
----
-## 🎓 Education
+I'm a software developer with experience building backend services and web applications using TypeScript, ASP.NET Core, Vue.js, and Next.js.
 
-🎓 **B.Sc. in Computer Science**  
-🏫 Istanbul Medipol University  
-📅 Graduated: 2023
+At **Hardal**, I work on real-time analytics and e-commerce attribution APIs, using Elysia and ClickHouse to query and process high-volume data. My focus is on maintainable service architecture, efficient data access, and reliable APIs.
 
----
+I'm also interested in AI-powered applications and practical ways to improve developer workflows.
 
-### 🔭 Professional Experience
-- **Full Stack Software Developer @ Hardal 🌭 (2025–Present)**  
-  - Building real-time analytics and e-commerce attribution APIs using TypeScript, Elysia, and ClickHouse.  
-  - Designed modular service architecture with validation layers, query builders, and data executors.  
-  - Optimized query performance for high-volume analytics data processing.
-    
-- **Full Stack Software Developer @ Doğuş Teknoloji (2024–2025)**  
-  - Developed large-scale ASP.NET Core + PostgreSQL microservices for the Dexpert platform.  
-  - Improved API efficiency by 25% through caching and asynchronous processing.  
-  - Worked in agile CI/CD environments (Azure Pipelines, XUnit).  
+I share technical notes and what I learn on my [personal blog](https://ikbalturgut.fyi).
 
-- **Backend Developer @ ONE Bilgi Sistemleri (2022–2024)**  
-  - Built backend services for high-traffic products (GameOn, PttCell, Ventures).  
-  - Integrated Umbraco CMS, optimized database queries, and automated deployments.  
+## Professional Experience
 
----
+### Full Stack Software Developer · Hardal
 
-## 🛠️ Tech Stack
+**2025 – Present**
 
-### 💻 Core
-<img src="https://skillicons.dev/icons?i=cs,ts,js,python,dotnet,nodejs" />
+- Build real-time analytics and e-commerce attribution APIs with TypeScript, Elysia, and ClickHouse.
+- Develop modular services with validation layers, query builders, and data executors.
+- Optimize queries for high-volume analytics workloads.
 
-### ⚙️ Frontend & Backend
-<img src="https://skillicons.dev/icons?i=vue,nextjs,laravel" />
+### Full Stack Software Developer · Doğuş Teknoloji
 
-### 🗄️ Data
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+**2024 – 2025**
 
-### 🚀 DevOps & Cloud
-<img src="https://skillicons.dev/icons?i=docker,git,githubactions,azure,aws" />
----
+- Developed ASP.NET Core and PostgreSQL microservices for the Dexpert platform.
+- Improved API performance through caching and asynchronous processing.
+- Worked with Azure Pipelines and xUnit to support automated delivery and testing.
 
-### 📫 Connect with Me
-- 🌍 [LinkedIn](https://www.linkedin.com/in/ikbalavsar)  
-- 💌 [gulsumikbalavsar@gmail.com](mailto:gulsumikbalavsar@gmail.com)  
+### Backend Developer · ONE Bilgi Sistemleri
 
----
+**2022 – 2024**
 
-### 🏆 Achievements
-- 🥇 **GenAithon 2024 Winner** – AI-Powered Documentation Tool  
-- 🎓 **Young Executive Academy 2022** – Leadership & Innovation Training  
-- 🏅 **Türk Telekom Hackathon Finalist 2021** – Future Technologies Challenge  
+- Built backend services for GameOn, PttCell, and Ventures.
+- Integrated Umbraco CMS and optimized database queries.
+- Contributed to deployment automation and backend maintenance.
 
----
+## Technical Skills
 
-⭐ *“Code with purpose, learn with passion, and build for impact.”*
+| Area | Technologies |
+| --- | --- |
+| Languages | TypeScript, JavaScript, C#, Python |
+| Backend | ASP.NET Core, Elysia, Node.js, Laravel, Umbraco |
+| Frontend | Vue.js, Next.js |
+| Databases & Analytics | ClickHouse, PostgreSQL, MySQL, MongoDB |
+| Infrastructure & Delivery | Docker, Git, GitHub Actions, Azure, AWS, Azure Pipelines |
+| Testing | xUnit |
+
+## Education
+
+**B.Sc. in Computer Science**  
+Istanbul Medipol University · 2023
+
+## Achievements & Programs
+
+- **GenAithon 2024 — Winner**  
+  AI-powered documentation tool.
+
+- **Young Executive Academy 2022 — Program Participant**  
+  Leadership and innovation training.
+
+- **Türk Telekom Hackathon 2021 — Finalist**  
+  Future Technologies Challenge.
+
+## Contact
+
+- [Personal Blog — ikbalturgut.fyi](https://ikbalturgut.fyi)
+- [LinkedIn](https://www.linkedin.com/in/ikbalavsar)
+- [gulsumikbalavsar@gmail.com](mailto:gulsumikbalavsar@gmail.com)

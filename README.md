@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ikbalturgut.fyi">Personal Blog</a>
+  <a href="https://ikbalturgut.fyi/?utm_source=github&utm_medium=profile&utm_campaign=readme">Personal Blog</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/ikbalavsar">LinkedIn</a>
   &nbsp;·&nbsp;
@@ -78,6 +78,6 @@ Istanbul Medipol University · 2023
 
 ## Contact
 
-- [Personal Blog — ikbalturgut.fyi](https://ikbalturgut.fyi)
+- [Personal Blog — ikbalturgut.fyi](https://ikbalturgut.fyi/?utm_source=github&utm_medium=profile&utm_campaign=readme)
 - [LinkedIn](https://www.linkedin.com/in/ikbalavsar)
 - [gulsumikbalavsar@gmail.com](mailto:gulsumikbalavsar@gmail.com)

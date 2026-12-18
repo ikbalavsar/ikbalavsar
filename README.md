@@ -21,7 +21,7 @@ At **Hardal**, I work on real-time analytics and e-commerce attribution APIs, us
 
 I'm also interested in AI-powered applications and practical ways to improve developer workflows.
 
-I share technical notes and what I learn on my [personal blog](https://ikbalturgut.fyi).
+I share technical notes and what I learn on my [personal blog](https://ikbalturgut.fyi/?utm_source=github&utm_medium=profile&utm_campaign=readme).
 
 ## Professional Experience
 
